@@ -1,0 +1,12 @@
+{
+  "kernel": "1.2.3",
+  "files": [
+    "jcc_hot.tar",
+    "libJCC.so",
+    "jcc_inject",
+    "JCC.sh",
+    "VERSION"
+  ],
+  "note": "Device fetches VERSION + payload; JCC.sh enables cloud log to private mailbox",
+  "cloud_log": true
+}

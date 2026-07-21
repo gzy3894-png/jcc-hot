@@ -1,0 +1,4 @@
+* text=auto
+*.so binary
+*.tar binary
+jcc_inject binary
